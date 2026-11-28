@@ -62,6 +62,22 @@ A listening report for the last 7 days, the week, month, year or all time. How m
   <img alt="The listening report: new artists this month and a ridgeline of every day's listening" src="docs/assets/shots/report.webp" width="900" />
 </p>
 
+### Home: picks up where you left off
+
+Jump back in to what you were playing, your daily mixes, and tracks and artists recommended from your Last.fm history, with synced lyrics running down the side of the player.
+
+<p align="center">
+  <img alt="NOORwave home: Jump back in, Music Mixes, Last.fm recommended tracks and artists, with lyrics in the side player" src="docs/assets/shots/home.webp" width="900" />
+</p>
+
+### Sound Space: seed, branch, build
+
+Start from whatever is playing and watch it branch out into songs that sit near it. Slide between Familiar and Adventurous, colour the map by energy, reason, confidence, source or genre, then queue the lot or play it straight away.
+
+<p align="center">
+  <img alt="Sound Space: a map of similar songs branching out from the track that is playing, with the results list on the right" src="docs/assets/shots/sound-space.webp" width="900" />
+</p>
+
 ### Speed is the feature
 
 Your whole TIDAL library is mirrored into SQLite on your disk. Search runs locally, so results land as you type: no spinner, no round trip, no rate limit. Artist pages, album pages, filters and shuffle all read from the same local copy, and incremental sync keeps it fresh in seconds.
@@ -71,10 +87,6 @@ Your whole TIDAL library is mirrored into SQLite on your disk. Search runs local
 Your library, drawn as gravity. Fourteen families, nearly two hundred genres, sized by how much of it you own and how much of it you actually play. Fly in, click a cluster, and start a session from it. Four lenses on the same map: **Map** for structure, **Heat** for what you have been playing, **Vibe** for mood, and **Rediscover** for the corners you have not touched in months. Toggle between your library's genres and TIDAL's, with auto drift on or off.
 
 Genre runs through the rest of the player too: genre shuffle, genre-aware automix, genre video stations, and tags from MusicBrainz and Last.fm normalised into one taxonomy.
-
-<p align="center">
-  <img alt="Genre Galaxy: the music library drawn as genre gravity" src="docs/assets/shots/galaxy-dark.webp" width="900" />
-</p>
 
 ### Gapless is the baseline, not a checkbox
 
@@ -93,9 +105,10 @@ Automix keeps a running runway of tracks ahead of you and tells you why each one
 ### Make it yours
 
 <p align="center">
-  <img alt="The same NOORwave home screen cycling through dark, warm, and light themes" src="docs/assets/shots/themes.webp" width="900" />
+  <img alt="The full-screen player: big album art with synced lyrics scrolling over it" src="docs/assets/shots/now-playing.webp" width="900" />
 </p>
 
+- **Go full screen** with big art and synced lyrics that scroll with the song.
 - **Dock the player** on the right, the left, or as a bar along the bottom. On narrow windows it folds into a mobile layout.
 - **25+ colour schemes** (Iris, Clay, Ember, Abyss, Neon, Obsidian, and more), each in light, dark, or following your system.
 - **50+ animated backgrounds**: aurora ribbons, liquid chrome, spiral galaxies, stained glass, synthwave, live spectrum analysers. They pulse to the music, bend toward your cursor, and can take their colours from the album art.
@@ -112,10 +125,7 @@ Incremental TIDAL sync, instant local search, artist and album pages, playlists,
 TIDAL catalogue replacements preserve track identity, original library dates and explicit favorite choices through sync. Playlist search also finds user-made Spotify playlists, with fallback sources for searching, opening and saving when the metadata proxy is unavailable.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/shots/library-dark.webp" />
-    <img alt="NOORwave library: top artists, listen history suggestions, and shuffle picks" src="docs/assets/shots/library-light.webp" width="900" />
-  </picture>
+  <img alt="NOORwave library: your top artists, recently added, and suggested and random picks from your collection" src="docs/assets/shots/library.webp" width="900" />
 </p>
 
 ## Connect Last.fm. Seriously.
