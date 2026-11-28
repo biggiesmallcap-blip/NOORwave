@@ -86,7 +86,7 @@ Your whole TIDAL library is mirrored into SQLite on your disk. Search runs local
 
 Your library, drawn as gravity. Fourteen families, nearly two hundred genres, sized by how much of it you own and how much of it you actually play. Fly in, click a cluster, and start a session from it. Four lenses on the same map: **Map** for structure, **Heat** for what you have been playing, **Vibe** for mood, and **Rediscover** for the corners you have not touched in months. Toggle between your library's genres and TIDAL's, with auto drift on or off.
 
-Genre runs through the rest of the player too: genre shuffle, genre-aware automix, genre video stations, and tags from MusicBrainz and Last.fm normalised into one taxonomy.
+Genre runs through the rest of the player too: genre shuffle, genre-aware automix, genre channels in On Air, and tags from MusicBrainz and Last.fm normalised into one taxonomy.
 
 ### Gapless is the baseline, not a checkbox
 
@@ -121,8 +121,6 @@ There is a full PWA at `/remote`, served by the same process on the same port. N
 ### A library that behaves like a local collection
 
 Incremental TIDAL sync, instant local search, artist and album pages, playlists, duplicate detection, and metadata enrichment from MusicBrainz, Last.fm, and Discogs.
-
-TIDAL catalogue replacements preserve track identity, original library dates and explicit favorite choices through sync. Playlist search also finds user-made Spotify playlists, with fallback sources for searching, opening and saving when the metadata proxy is unavailable.
 
 <p align="center">
   <img alt="NOORwave library: your top artists, recently added, and suggested and random picks from your collection" src="docs/assets/shots/library.webp" width="900" />
@@ -184,7 +182,7 @@ Bug reports are genuinely useful. Send one through the [help desk on noorwave.ap
 
 ## Disclaimer
 
-NOORwave uses TIDAL's unofficial API through PKCE OAuth2. It is not affiliated with, endorsed by, or associated with TIDAL Music AS or MQA Ltd. Credentials are stored locally, encrypted, in SQLite. Intended for personal use only.
+NOORwave uses TIDAL's unofficial API through PKCE OAuth2. It is not affiliated with, endorsed by, or associated with TIDAL Music AS. Credentials are stored locally, encrypted, in SQLite. Intended for personal use only.
 
 ## License
 
