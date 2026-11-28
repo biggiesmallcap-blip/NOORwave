@@ -84,23 +84,23 @@ Your whole TIDAL library is mirrored into SQLite on your disk. Search runs local
 
 ### Genre Galaxy
 
-Your library, drawn as gravity. Fourteen families, nearly two hundred genres, sized by how much of it you own and how much of it you actually play. Fly in, click a cluster, and start a session from it. Four lenses on the same map: **Map** for structure, **Heat** for what you have been playing, **Vibe** for mood, and **Rediscover** for the corners you have not touched in months. Toggle between your library's genres and TIDAL's, with auto drift on or off.
+Your library, drawn as gravity. Fourteen families and nearly three hundred genres, sized by how much of it you own and how much of it you actually play. Fly in, click a cluster, and start a session from it. Four lenses on the same map: **Map** for structure, **Heat** for what you have been playing, **Vibe** for mood, and **Rediscover** for the corners you have not touched in months.
 
 Genre runs through the rest of the player too: genre shuffle, genre-aware automix, genre channels in On Air, and tags from MusicBrainz and Last.fm normalised into one taxonomy.
 
 ### Gapless is the baseline, not a checkbox
 
-A `NearEnd` event fires 15 seconds before a track ends so the next one is already decoded and buffered when the current one runs out. On every transition the output stream is rebuilt to match the source sample rate, so a 96 kHz record plays at 96 kHz instead of being quietly resampled to whatever the device was last set to. On Windows, NOORwave drives WASAPI in exclusive mode directly, which means the OS mixer is out of the path entirely. Crossfade, DASH segment seek, media keys, and tray transport are all in the core player rather than bolted on.
+The next track is already loaded before the current one ends, so albums play straight through with no gap. The output follows each track's sample rate, so a 96 kHz record plays at 96 kHz instead of being quietly resampled. On Windows you can turn on exclusive mode to take the system mixer out of the path entirely. Crossfade, instant seeking, media keys and play controls in the taskbar preview are all built in.
 
 ### Transitions that are planned, not hoped for
 
-The DJ cockpit reads the outgoing and incoming tracks as audio profiles and plans the cues, duration and gain changes ahead of time. Blends, cuts, bass swaps and energy changes use the available beat, phrase and harmonic evidence. **Conservative**, **Balanced** and **Adventurous** preferences guide the choices; uncertain analysis falls back to a safe crossfade.
+The DJ mode listens to both tracks and plans each transition ahead of time: where to cue, how long to blend, and when to cut, swap the bass or lift the energy. Pick **Conservative**, **Balanced** or **Adventurous** to set how bold it gets; when it is unsure, it falls back to a clean crossfade.
 
-DJ and Automix show the outgoing track, transition and incoming track together, with animation driven by confirmed playback. **Why this transition?**, **Fine Tune** and **Diagnostics** expose the reasoning and controls. Harmonic and BPM matching use Camelot key detection, tempo and energy analysis. Compatible keys get favoured, clashes get penalised, and unanalyzed tracks keep neutral scores. Seeking through a mix follows the incoming track's original audio and position, including while paused.
+It reads key, tempo and energy, so songs in compatible keys get favoured and clashes get avoided. The mix view shows the outgoing track, the transition and the incoming track together, and you can fine-tune any transition yourself.
 
 ### Automix that learns *your* library
 
-Automix keeps a running runway of tracks ahead of you and tells you why each one is there. It prefers learned neighbours from an embedding model trained on your own listening history, penalises hub tracks so the same twenty songs do not leak into every genre, and falls back to a session taste profile when the model has nothing to say. Clear the queue by hand and it backs off for a minute instead of immediately refilling what you just deleted. Four shuffle modes sit on a separate axis: plain, weighted by favourites and recency, genre-bucketed, and harmonically stabilised.
+Turn on **Keep playing** and NOORwave keeps a runway of tracks ahead of you, with a reason for each one. It learns from your own listening on your own machine, keeps the same handful of songs from turning up everywhere, and leans on your current session when it has less to go on. Clear the queue by hand and it backs off for a minute instead of refilling what you just deleted. **Smart shuffle** weaves fresh picks in between your own tracks.
 
 ### Make it yours
 
@@ -110,8 +110,8 @@ Automix keeps a running runway of tracks ahead of you and tells you why each one
 
 - **Go full screen** with big art and synced lyrics that scroll with the song.
 - **Dock the player** on the right, the left, or as a bar along the bottom. On narrow windows it folds into a mobile layout.
-- **25+ colour schemes** (Iris, Clay, Ember, Abyss, Neon, Obsidian, and more), each in light, dark, or following your system.
-- **50+ animated backgrounds**: aurora ribbons, liquid chrome, spiral galaxies, stained glass, synthwave, live spectrum analysers. They pulse to the music, bend toward your cursor, and can take their colours from the album art.
+- **Pick your colours**: eleven accents (Iris, Sky, Mint, Coral, Crimson and more) on four backgrounds (Black, Graphite, Clay, Ink), each in light, dark, or following your system.
+- **60+ animated backgrounds**: aurora ribbons, liquid chrome, spiral galaxies, stained glass, synthwave, live spectrum analysers. They pulse to the music, bend toward your cursor, and can take their colours from the album art.
 
 
 ### The phone in your pocket is the remote
@@ -120,7 +120,7 @@ There is a full PWA at `/remote`, served by the same process on the same port. N
 
 ### A library that behaves like a local collection
 
-Incremental TIDAL sync, instant local search, artist and album pages, playlists, duplicate detection, and metadata enrichment from MusicBrainz, Last.fm, and Discogs.
+Incremental TIDAL sync, instant local search, artist and album pages, playlists, a duplicates finder, and genres and tags from MusicBrainz and Last.fm.
 
 <p align="center">
   <img alt="NOORwave library: your top artists, recently added, and suggested and random picks from your collection" src="docs/assets/shots/library.webp" width="900" />
@@ -133,7 +133,7 @@ Incremental TIDAL sync, instant local search, artist and album pages, playlists,
 With a Last.fm API key in place you get:
 
 - **Genre tags across your whole library.** This is what fills in Genre Galaxy, the genre shuffle mode, and genre-aware automix. Without it, large parts of the map are empty.
-- **Similar-track radio.** Last.fm similarity is the producer behind the radio queue. Song radio and artist radio get much better reach.
+- **Better radio.** Song radio and artist radio draw on Last.fm's similar tracks, so they reach much further.
 - **Trending and charts data.**
 - **Scrobbling** to your Last.fm profile, once you add the shared secret as well.
 
@@ -182,7 +182,7 @@ Bug reports are genuinely useful. Send one through the [help desk on noorwave.ap
 
 ## Disclaimer
 
-NOORwave uses TIDAL's unofficial API through PKCE OAuth2. It is not affiliated with, endorsed by, or associated with TIDAL Music AS. Credentials are stored locally, encrypted, in SQLite. Intended for personal use only.
+NOORwave is an independent app. It is not affiliated with, endorsed by, or associated with TIDAL Music AS. You sign in with your own TIDAL account and need an active subscription to play music. Your sign-in is stored encrypted on your own computer. Intended for personal use only.
 
 ## License
 
