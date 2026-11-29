@@ -156,7 +156,7 @@ Get the latest version from [noorwave.app](https://noorwave.app/#download). It p
 |---|---|---|
 | Windows | [Installer (.exe)](https://releases.noorwave.app/latest/NOORwave-windows-x64-setup.exe) | Recommended. Updates itself. |
 | Windows | [Portable (.zip)](https://releases.noorwave.app/latest/NOORwave-windows-x64.zip) | Unzip anywhere and run. |
-| macOS | [Apple silicon (.tar.gz)](https://releases.noorwave.app/latest/NOORwave-macos-arm64.tar.gz) | M1 and newer. Not Apple-signed yet, see [noorwave.app](https://noorwave.app/#help). |
+| macOS | [Apple silicon (.tar.gz)](https://releases.noorwave.app/latest/NOORwave-macos-arm64.tar.gz) | M1 and newer. On v1.2 for now. Not Apple-signed yet, see [noorwave.app](https://noorwave.app/#help). |
 | Linux x64 | [.deb](https://releases.noorwave.app/latest/NOORwave-linux-x64.deb) &middot; [AppImage](https://releases.noorwave.app/latest/NOORwave-linux-x64.AppImage) | Ubuntu, Debian and friends; AppImage for other distros. |
 
 These links always serve the newest version. Release notes are on the [releases page](../../releases).
