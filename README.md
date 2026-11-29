@@ -32,10 +32,10 @@ NOORwave brings that back, built from your own taste. It mirrors your TIDAL libr
 
 ### On Air: a night of music TV, every night
 
-Channels built from what you love, from **Your Channel** to Jazz, House and Hard Rock, each playing on a daily clock. The guide shows what's on now and next. Flick through, tune in, or leave it running. Pick how far it roams with **Familiar**, **Mixed** or **Adventurous**, watch in up to 1080p with a soft dip between videos, and send it to the big screen with **Play on TV** (Chromecast and DLNA smart TVs).
+Dozens of channels built from what you love, over a hundred on a big library, from **Your Channel** to Jazz, House and Hard Rock, each playing on a daily clock. The guide shows what's on now and next. Flick through, tune in, or leave it running. Pick how far it roams with **Familiar**, **Mixed** or **Adventurous**, watch in up to 1080p with a soft dip between videos, and send it to the big screen with **Play on TV** (Chromecast and DLNA smart TVs).
 
 <p align="center">
-  <img alt="The On Air TV guide: twenty channels and what's on each" src="docs/assets/shots/onair-guide.webp" width="900" />
+  <img alt="The On Air TV guide: your channels and what's on each" src="docs/assets/shots/onair-guide.webp" width="900" />
 </p>
 
 ### The Atlas: every artist on one map
